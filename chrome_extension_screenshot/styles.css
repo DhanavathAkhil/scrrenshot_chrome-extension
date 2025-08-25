@@ -1,0 +1,28 @@
+/* styles.css */
+.ai-sum-toolbar {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  padding: 16px;
+  width: 240px;
+}
+
+.ai-sum-toolbar h4 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.ai-sum-toolbar button {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+}
+
+.ai-sum-micro {
+  color: #6b7280;
+  font-size: 12px;
+  margin-top: 10px;
+}

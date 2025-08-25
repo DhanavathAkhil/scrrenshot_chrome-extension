@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "AI Screenshot Capture",
+  "version": "1.0",
+  "description": "Capture screenshots at any point and save to local file system.",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "scripting",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
